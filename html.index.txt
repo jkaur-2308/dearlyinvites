@@ -1,0 +1,26 @@
+<section id="about" style="padding:80px 20px; text-align:center; max-width:800px; margin:auto;">
+  <h2 style="font-size:32px; letter-spacing:2px;">About Dearly Invites</h2>
+  <p style="font-size:18px; margin-top:20px;">
+    Hi, I’m <strong>Jasmeet Kaur</strong>, the founder and creative mind behind Dearly Invites.
+  </p>
+  <p style="font-size:16px; line-height:1.8; margin-top:15px;">
+    Dearly Invites was created with a vision to design invitations that feel refined,
+    elegant, and unforgettable. I specialize in aesthetic, modern luxury designs that
+    blend minimal beauty with sophisticated detail — perfect for weddings,
+    engagements, and life’s most meaningful celebrations.
+  </p>
+  <p style="font-size:16px; line-height:1.8; margin-top:15px;">
+    Every invitation is thoughtfully crafted to reflect your story with grace and style.
+    My goal is to turn your special moments into timeless first impressions.
+  </p>
+</section>
+
+<section id="contact" style="padding:60px 20px; text-align:center; background-color:#f7f5f2;">
+  <h2 style="font-size:28px; letter-spacing:2px;">Contact</h2>
+  <p style="font-size:16px; margin-top:15px;">
+    Email: nancykaur1128@gmail.com
+  </p>
+  <p style="font-size:16px;">
+    Phone: 07833816176
+  </p>
+</section>
